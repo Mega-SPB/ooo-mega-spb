@@ -19,18 +19,18 @@
 
 | Что нужно | Раздел | Цена |
 | --- | --- | --- |
-| Открыть торговый остров в ТЦ | [Островные конструкции](https://ooo-mega.ru/vm/torgovoe-oborudovanie/ostrovnye-konstruktsii/) | от 700 000 ₽ |
+| Открыть торговый остров в ТЦ | [Островные конструкции](https://ooo-mega.ru/vm/torgovoe-oborudovanie/ostrovnye-konstruktsii/) | от 700 000 ₽ |
 | Оснастить магазин мебелью и витринами | [Торговая мебель](https://ooo-mega.ru/vm/torgovoe-oborudovanie/) | по расчёту |
-| Поставить стеклянные витрины | [Стеклянные торговые витрины](https://ooo-mega.ru/vm/torgovoe-oborudovanie/steklyannye-vitriny/) | от 12 000 ₽ |
-| Сделать кассовую зону | [Кассовые прилавки](https://ooo-mega.ru/vm/torgovoe-oborudovanie/kassovye-prilavki/) | от 16 000 ₽ |
-| Заказать стойку администратора | [Стойки ресепшн](https://ooo-mega.ru/vm/torgovoe-oborudovanie/stojki-resepshn/) | от 28 000 ₽ |
-| Оборудовать пекарню | [Оборудование для пекарни](https://ooo-mega.ru/vm/torgovoe-oborudovanie/dlja-pekarni/) | от 25 000 ₽ |
+| Поставить стеклянные витрины | [Стеклянные торговые витрины](https://ooo-mega.ru/vm/torgovoe-oborudovanie/steklyannye-vitriny/) | от 12 000 ₽ |
+| Сделать кассовую зону | [Кассовые прилавки](https://ooo-mega.ru/vm/torgovoe-oborudovanie/kassovye-prilavki/) | от 16 000 ₽ |
+| Заказать стойку администратора | [Стойки ресепшн](https://ooo-mega.ru/vm/torgovoe-oborudovanie/stojki-resepshn/) | от 28 000 ₽ |
+| Оборудовать пекарню | [Оборудование для пекарни](https://ooo-mega.ru/vm/torgovoe-oborudovanie/dlja-pekarni/) | от 25 000 ₽ |
 | Купить стеллажи в магазин или на склад | [Торговые стеллажи](https://ooo-mega.ru/vm/torgovye-stellazhi/) | по расчёту |
 | Повесить светодиодный экран | [Светодиодные экраны](https://ooo-mega.ru/vm/svetodiodnye-ekrany/) | по расчёту |
-| Сделать светящуюся вывеску | [Световые вывески](https://ooo-mega.ru/vm/svetodiodnye-ekrany/svetovye-vyveski-dlya-magazinov/) | от 40 000 ₽ за м² |
-| Взять экран на мероприятие | [Аренда экранов](https://ooo-mega.ru/vm/svetodiodnye-ekrany/arenda/) | от 4 000 ₽ |
+| Сделать светящуюся вывеску | [Световые вывески](https://ooo-mega.ru/vm/svetodiodnye-ekrany/svetovye-vyveski-dlya-magazinov/) | от 40 000 ₽ за м² |
+| Взять экран на мероприятие | [Аренда экранов](https://ooo-mega.ru/vm/svetodiodnye-ekrany/arenda/) | от 4 000 ₽ |
 | Распилить ЛДСП по своим размерам | [Распил и кромление](https://ooo-mega.ru/vm/raspil-ldsp-dsp/) | 41–48 ₽ за погонный метр |
-| Оборудовать музейную экспозицию | [Экспозиционное оборудование](https://ooo-mega.ru/vm/oborudovanie-dlja-muzeev/ekspozitsionnoe-oborudovanie/) | от 6 650 ₽ |
+| Оборудовать музейную экспозицию | [Экспозиционное оборудование](https://ooo-mega.ru/vm/oborudovanie-dlja-muzeev/ekspozitsionnoe-oborudovanie/) | от 6 650 ₽ |
 
 «От» — нижняя граница на странице раздела. Итог считается по размерам, материалу и комплектации.
 
@@ -58,17 +58,17 @@
 
 | Изделие или работа | Раздел | Цена |
 | --- | --- | --- |
-| Видеовывеска | [Видеовывески](https://ooo-mega.ru/vm/svetodiodnye-ekrany/videovyveski/) | от 20 000 ₽ |
-| Напольный экран | [Напольные экраны](https://ooo-mega.ru/vm/svetodiodnye-ekrany/napolnye/) | от 31 000 ₽ |
-| Экран на автомобиль | [Экраны для авто](https://ooo-mega.ru/vm/svetodiodnye-ekrany/dlja-avtomobilja/) | от 85 000 ₽ |
-| Видеостойка для рекламы | [Видеостойки](https://ooo-mega.ru/vm/svetodiodnye-ekrany/videostojki/) | от 150 000 ₽ |
-| Светодиодный пол | [Видеополы](https://ooo-mega.ru/vm/svetodiodnye-ekrany/videopoly/) | от 100 000 ₽ за м² |
-| Медиакуб | [Медиакубы](https://ooo-mega.ru/vm/svetodiodnye-ekrany/mediakuby/) | от 200 000 ₽ |
-| Экран в конференц-зал | [Для конференц-зала](https://ooo-mega.ru/vm/svetodiodnye-ekrany/dlja-konferents-zala/) | от 40 000 ₽ за м² |
-| Прозрачный экран | [Прозрачные экраны](https://ooo-mega.ru/vm/svetodiodnye-ekrany/prozrachnye/) | от 350 000 ₽ |
-| Табло цен для АЗС | [Табло для АЗС](https://ooo-mega.ru/vm/svetodiodnye-ekrany/tablo-azs/) | от 15 000 ₽ |
-| Спортивное табло | [Спортивные табло](https://ooo-mega.ru/vm/svetodiodnye-ekrany/elektronnye-sportivnye-tablo/) | от 15 000 ₽ |
-| Ремонт и обслуживание | [Сервис и ремонт](https://ooo-mega.ru/vm/svetodiodnye-ekrany/obsluzhivanie-remont/) | от 5 000 ₽ |
+| Видеовывеска | [Видеовывески](https://ooo-mega.ru/vm/svetodiodnye-ekrany/videovyveski/) | от 20 000 ₽ |
+| Напольный экран | [Напольные экраны](https://ooo-mega.ru/vm/svetodiodnye-ekrany/napolnye/) | от 31 000 ₽ |
+| Экран на автомобиль | [Экраны для авто](https://ooo-mega.ru/vm/svetodiodnye-ekrany/dlja-avtomobilja/) | от 85 000 ₽ |
+| Видеостойка для рекламы | [Видеостойки](https://ooo-mega.ru/vm/svetodiodnye-ekrany/videostojki/) | от 150 000 ₽ |
+| Светодиодный пол | [Видеополы](https://ooo-mega.ru/vm/svetodiodnye-ekrany/videopoly/) | от 100 000 ₽ за м² |
+| Медиакуб | [Медиакубы](https://ooo-mega.ru/vm/svetodiodnye-ekrany/mediakuby/) | от 200 000 ₽ |
+| Экран в конференц-зал | [Для конференц-зала](https://ooo-mega.ru/vm/svetodiodnye-ekrany/dlja-konferents-zala/) | от 40 000 ₽ за м² |
+| Прозрачный экран | [Прозрачные экраны](https://ooo-mega.ru/vm/svetodiodnye-ekrany/prozrachnye/) | от 350 000 ₽ |
+| Табло цен для АЗС | [Табло для АЗС](https://ooo-mega.ru/vm/svetodiodnye-ekrany/tablo-azs/) | от 15 000 ₽ |
+| Спортивное табло | [Спортивные табло](https://ooo-mega.ru/vm/svetodiodnye-ekrany/elektronnye-sportivnye-tablo/) | от 15 000 ₽ |
+| Ремонт и обслуживание | [Сервис и ремонт](https://ooo-mega.ru/vm/svetodiodnye-ekrany/obsluzhivanie-remont/) | от 5 000 ₽ |
 
 **Где ставят:** [в помещении](https://ooo-mega.ru/vm/svetodiodnye-ekrany/dlja-pomeschenij/) · [на улице](https://ooo-mega.ru/vm/svetodiodnye-ekrany/ulichnye/) · [на фасаде здания](https://ooo-mega.ru/vm/svetodiodnye-ekrany/na-fasad-zdanija/) · [в торговом центре](https://ooo-mega.ru/vm/svetodiodnye-ekrany/dlya-torgovykh-centrov/) · [в бизнес-центре](https://ooo-mega.ru/vm/svetodiodnye-ekrany/dlya-biznes-centrov/) · [в гостинице](https://ooo-mega.ru/vm/svetodiodnye-ekrany/dlja-gostinits-otelej/) · [на сцене](https://ooo-mega.ru/vm/svetodiodnye-ekrany/dlya-sceny/) · [в театре](https://ooo-mega.ru/vm/svetodiodnye-ekrany/dlja-teatra/) · [в кинотеатре](https://ooo-mega.ru/vm/svetodiodnye-ekrany/dlya-kinoteatrov/) · [в актовом зале](https://ooo-mega.ru/vm/svetodiodnye-ekrany/v-aktovyj-zal/) · [на стадионе](https://ooo-mega.ru/vm/svetodiodnye-ekrany/dlya-stadionov/) · [на выставке](https://ooo-mega.ru/vm/svetodiodnye-ekrany/dlja-vystavki/) · [в аэропорту](https://ooo-mega.ru/vm/svetodiodnye-ekrany/led-tablo-dlya-aehroportov/)
 
